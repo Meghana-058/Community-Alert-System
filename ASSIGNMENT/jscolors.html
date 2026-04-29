@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Color Selector</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        h2 {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Select Your Favorite Color</h1>
+    
+    <button id="red">Red</button>
+    <button id="blue">Blue</button>
+    <button id="green">Green</button>
+    <button id="yellow">Yellow</button>
+    <button id="orange">Orange</button>
+
+    <h2 id="message"></h2>
+
+    <script>
+        // Function to change background color and display a message
+        function setColor(color) {
+            document.body.style.backgroundColor = color;
+            document.getElementById("message").textContent = "Your favorite color is " + color + "!";
+        }
+
+        // Attaching event handlers to buttons
+        document.getElementById("red").onclick = function() {
+            setColor("red");
+        };
+        document.getElementById("blue").onclick = function() {
+            setColor("blue");
+        };
+        document.getElementById("green").onclick = function() {
+            setColor("green");
+        };
+        document.getElementById("yellow").onclick = function() {
+            setColor("yellow");
+        };
+        document.getElementById("orange").onclick = function() {
+            setColor("orange");
+        };
+    </script>
+
+</body>
+</html>
